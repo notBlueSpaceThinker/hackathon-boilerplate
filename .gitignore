@@ -187,12 +187,19 @@ desktop.ini
 
 # Hackathon Data & ML / AI models
 data/
+!data/.gitkeep
 datasets/
+!datasets/.gitkeep
 models/
+!models/.gitkeep
 weights/
+!weights/.gitkeep
 checkpoints/
+!checkpoints/.gitkeep
 *.parquet
+!*.parquet
 *.pt
+!*.pt
 *.pth
 *.bin
 *.safetensors
