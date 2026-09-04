@@ -85,9 +85,6 @@ def main() -> None:
     else:
         paths = [root_dir]
 
-    if not paths:
-        sys.exit(0)
-
     exit_code = 0
 
     if not args.format_only:
