@@ -1,0 +1,33 @@
+[project]
+name = "rag"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "llama-index-core>=0.14.26",
+    "llama-index-llms-openai-like>=0.9.0",
+    "pydantic-settings>=2.16.3",
+    "pyyaml>=6.0.4",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = [
+    "E",
+    "W",
+    "I",
+    "B",
+    "UP",
+    "RUF",
+    "FAST",
+]
+
+ignore = [
+    "B008",
+    "RUF001",
+    "RUF002",
+    "RUF003",
+]
