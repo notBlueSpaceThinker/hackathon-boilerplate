@@ -5,7 +5,7 @@ from llama_index.core.base.embeddings.base import BaseEmbedding
 from llama_index.core.embeddings import MockEmbedding
 from llama_index.embeddings.openai_like import OpenAILikeEmbedding
 
-from src.config import settings
+from src.config.settings import settings
 
 logger = logging.getLogger(__name__)
 

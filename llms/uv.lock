@@ -547,6 +547,31 @@ wheels = [
 ]
 
 [[package]]
+name = "llama-index-embeddings-openai"
+version = "0.6.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "llama-index-core" },
+    { name = "openai" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/06/52/eb56a4887501651fb17400f7f571c1878109ff698efbe0bbac9165a5603d/llama_index_embeddings_openai-0.6.0.tar.gz", hash = "sha256:eb3e6606be81cb89125073e23c97c0a6119dabb4827adbd14697c2029ad73f29", size = 7629, upload-time = "2026-03-12T20:21:27.234Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4e/d1/4bb0b80f4057903110060f617ef519197194b3ff5dd6153d850c8f5676fa/llama_index_embeddings_openai-0.6.0-py3-none-any.whl", hash = "sha256:039bb1007ad4267e25ddb89a206dfdab862bfb87d58da4271a3919e4f9df4d61", size = 7666, upload-time = "2026-03-12T20:21:28.079Z" },
+]
+
+[[package]]
+name = "llama-index-embeddings-openai-like"
+version = "0.5.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "llama-index-embeddings-openai" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/6e/4c/4f2b97873a02d7de0ebf3dddfdb3fd33f2d3b8265fcbd5448870151b0273/llama_index_embeddings_openai_like-0.5.0.tar.gz", hash = "sha256:c328ab7b83cf2d90cc5791762cddfd7e7f2c898d1a23cfbc67df471d7c07195e", size = 3845, upload-time = "2026-11-14T02:08:15.403Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/58/02/418a8b4d9a6e51a67276ff42fcb51542f7e479c139c1d3423ff228d12654/llama_index_embeddings_openai_like-0.5.0-py3-none-any.whl", hash = "sha256:9377d8dbf9a29a51df2ac1a9a429af5f9b604fc90ed957c29022aaf12d5c22bd", size = 3631, upload-time = "2026-11-14T02:08:14.566Z" },
+]
+
+[[package]]
 name = "llama-index-instrumentation"
 version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
@@ -998,6 +1023,7 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "llama-index-core" },
+    { name = "llama-index-embeddings-openai-like" },
     { name = "llama-index-llms-openai-like" },
     { name = "pydantic-settings" },
     { name = "pyyaml" },
@@ -1007,6 +1033,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "llama-index-core", specifier = ">=0.14.26" },
+    { name = "llama-index-embeddings-openai-like", specifier = ">=0.5.0" },
     { name = "llama-index-llms-openai-like", specifier = ">=0.9.0" },
     { name = "pydantic-settings", specifier = ">=2.16.3" },
     { name = "pyyaml", specifier = ">=6.0.4" },
