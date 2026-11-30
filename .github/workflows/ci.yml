@@ -9,27 +9,23 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  ruff:
-    name: Ruff check
+  check_llms:
+    name: Check LLM folder
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: backend
+        working-directory: llms
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
         with:
-          python-version: "3.13"
-          cache: "pip"
-          cache-dependency-path: "requirements.txt"
-
-      - name: Install Ruff from requirements
-        run: |
-          pip install $(grep -i -E "^ruff[=><~]" requirements.txt)
+          python-version: "3.15"
+          enable-cache: true
+          cache-dependency-glob: "llms/uv.lock"
 
       - name: Run Ruff check
-        run: python scripts/check_ruff.py
+        run: uv run --frozen python ../scripts/ruff_check.py

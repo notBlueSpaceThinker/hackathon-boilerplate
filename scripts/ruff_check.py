@@ -75,8 +75,8 @@ def main() -> None:
 
     args = parser.parse_args()
 
-    root_dir = args.root_dir_path
-    toml_path = args.toml_path or root_dir / "pyproject.toml"
+    root_dir = args.root_dir_path.resolve()
+    toml_path = (args.toml_path or root_dir / "pyproject.toml").resolve()
     if not toml_path.exists():
         sys.exit(1)
 
